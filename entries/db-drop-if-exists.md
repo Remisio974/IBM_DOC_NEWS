@@ -25,3 +25,5 @@ DROP TABLE IF EXISTS QTEMP.TEST;
 - Exemple destructif : utiliser uniquement une table de test.
 
 [Source IBM](https://www.ibm.com/support/pages/node/6250925)
+
+[Volubis – Pause-café n° 86](https://www.volubis.fr/Pausecaf/PAUSECAF86.html)

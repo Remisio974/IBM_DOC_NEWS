@@ -16,7 +16,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Vérifier les fiches publiées
         run: python3 scripts/publish.py --check
-      - name: Détecter les nouveautés IBM
+      - name: Tester la veille
+        run: python3 scripts/test_monitor.py
+      - name: Détecter les nouveautés IBM et Volubis
         run: python3 scripts/monitor.py
       - name: Enregistrer les candidats (sans publication)
         run: |

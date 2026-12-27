@@ -21,7 +21,13 @@
     "Exemple destructif : utiliser uniquement une table de test."
   ],
   "source": "https://www.ibm.com/support/pages/node/6250925",
-  "revision": 2,
+  "revision": 3,
   "publishedAt": "2020-11",
-  "updatedAt": "2026-12-27"
+  "updatedAt": "2026-12-27",
+  "references": [
+    {
+      "label": "Volubis – Pause-café n° 86",
+      "url": "https://www.volubis.fr/Pausecaf/PAUSECAF86.html"
+    }
+  ]
 }

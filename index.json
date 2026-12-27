@@ -33,8 +33,8 @@
     },
     {
       "id": "db-drop-if-exists",
-      "revision": 2,
-      "sha256": "5889380f243928e68cccf7752b249fb0d5071acef2c55c5cfba5dc60e9ce638f",
+      "revision": 3,
+      "sha256": "1a8557706b64687459464e8262d08b1dc7833fba0fc97c49b0865d042a8de7bc",
       "path": "entries/db-drop-if-exists.json"
     },
     {

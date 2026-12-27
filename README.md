@@ -1,5 +1,5 @@
 # IBM_DOC_NEWS — catalogue public Doc IBM i
-Ce dépôt ne contient que les fiches techniques publiques, leur index et le suivi des sources IBM. Aucun code de l'application privée, profil, note personnelle ou historique de consultation.
+Ce dépôt ne contient que les fiches techniques publiques, leur index et le suivi des sources IBM et Volubis. Aucun code de l'application privée, profil, note personnelle ou historique de consultation.
 L'application lit sans authentification `index.json` et télécharge uniquement les entrées JSON nouvelles ou révisées ; les fichiers Markdown sont lisibles sur GitHub.
 
 ## Publication
@@ -9,4 +9,4 @@ L'application lit sans authentification `index.json` et télécharge uniquement 
 4. Publier les entrées et l'index dans le même commit sur main, après revue. Ne pas supprimer d'identifiants (catalogue additif en 1.7).
 
 ## Veille
-Le workflow GitHub Actions quotidien détecte les changements et liens des quatre sources IBM, conserve les empreintes antérieures en cas d'erreur et prépare des candidats JSON à relire. Il ne traduit ni n'invente les exemples ou les prérequis, et ne modifie jamais le catalogue publié. L'heure du planificateur est 05 h 15 UTC, susceptible de décalage. Le premier passage établit une référence. Les variantes de contenu HTML peuvent créer des candidats à écarter. La publication éditoriale reste manuelle.
+Le workflow GitHub Actions quotidien détecte les changements et liens des quatre sources IBM et de [Pause-café (Volubis)](https://volubis.fr/pausecafe.html), conserve les empreintes antérieures en cas d'erreur et prépare des candidats JSON à relire. Il ne traduit ni n'invente les exemples ou les prérequis, et ne modifie jamais le catalogue publié. L'heure du planificateur est 05 h 15 UTC, susceptible de décalage. Le premier passage établit une référence. Les variantes de contenu HTML peuvent créer des candidats à écarter. La publication éditoriale reste manuelle. Les six éditions de Pause-café les plus récentes liées depuis la page d’index sont également surveillées, même si l’index ne change pas. Les articles Volubis servent de piste technique : croiser les informations avec IBM, éviter les doublons, rédiger des exemples originaux et citer Volubis dans le champ facultatif `references`. La source principale IBM reste requise pour la compatibilité avec l’APK 1.7 ; les références complémentaires sont rendues dans les fiches Markdown publiques.

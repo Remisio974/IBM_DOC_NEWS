@@ -26,13 +26,21 @@ def validate(d, name):
     assert isinstance(d["requirements"], list) and 1 <= len(d["requirements"]) <= 30
     assert all(isinstance(s, str) and s.strip() and len(s) <= 1800 for s in d["requirements"])
     u = urlparse(d["source"]); assert u.scheme == "https" and u.hostname and (u.hostname in ("ibm.com","ibm.biz") or u.hostname.endswith(".ibm.com")) and not u.username and not u.password and not u.port
+    refs=d.get("references",[])
+    assert isinstance(refs,list) and len(refs)<=10
+    for ref in refs:
+        assert isinstance(ref,dict) and set(ref)=={"label","url"}
+        assert isinstance(ref["label"],str) and 0<len(ref["label"])<=150 and not any(c in ref["label"] for c in "[]\r\n")
+        u=urlparse(ref["url"])
+        assert u.scheme=="https" and u.hostname in {"volubis.fr","www.volubis.fr"} and not u.username and not u.password and not u.port and not u.query and not u.fragment and re.fullmatch(r"/Pausecaf/PAUSECAF\d+[a-z]*\.html?",u.path,re.I)
 def markdown(d):
     def block(s):
         fence = "~" * max(3, max((len(t) for t in re.findall(r"~+", s)),default=0)+1)
         return fence+d["lang"]+"\n"+s+"\n"+fence
     return (f'# {d["title"]}\n\n{d["summary"]}\n\n**{d["period"]}** · IBM i {", ".join(d["versions"])}\n\n'
             f'## Avant\n\n{block(d["before"])}\n\n## Maintenant\n\n{block(d["after"])}\n\n## Prérequis\n\n'
-            +"\n".join("- "+x for x in d["requirements"])+f'\n\n[Source IBM]({d["source"]})\n')
+            +"\n".join("- "+x for x in d["requirements"])+f'\n\n[Source IBM]({d["source"]})\n'
+            +"".join(f'\n[{x["label"]}]({x["url"]})\n' for x in d.get("references",[])))
 def build(root=ROOT, check=False):
     index=root/"index.json";old={r["id"]:r for r in json.loads(index.read_text())["entries"]} if index.exists() else {}
     new=[]; outputs={}
