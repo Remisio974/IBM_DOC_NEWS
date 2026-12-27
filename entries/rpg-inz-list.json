@@ -1,0 +1,25 @@
+{
+  "id": "rpg-inz-list",
+  "category": "rpg",
+  "period": "Automne 2026",
+  "date": "2026-10",
+  "title": "Initialiser un tableau avec INZ(*LIST)",
+  "versions": [
+    "7.5",
+    "7.6"
+  ],
+  "summary": "Déclarer les valeurs et déduire le nombre d’éléments sans affectations successives.",
+  "lang": "rpg",
+  "before": "dcl-s ag char(3) dim(2);\nag(1) = 'MTB';\nag(2) = 'BOB';",
+  "after": "dcl-s ag char(3) dim(*inz)\n      inz(*list : 'MTB' : 'BOB');",
+  "requirements": [
+    "Compilateur 7.5 : 5770WDS SJ12272",
+    "Compilateur 7.6 : 5770WDS SJ12324",
+    "Compilation en 7.6 avec TGTRLS(V7R5M0) : SJ12341",
+    "Exécution : aucun PTF distinct indiqué dans cette fiche IBM."
+  ],
+  "source": "https://www.ibm.com/support/pages/fall-2026-initialize-array-list-values",
+  "revision": 1,
+  "publishedAt": "2026-10",
+  "updatedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "db-boolean",
+  "category": "db",
+  "period": "Base 7.5 · 2022",
+  "date": "2022-05",
+  "title": "Type BOOLEAN en SQL",
+  "versions": [
+    "7.5",
+    "7.6"
+  ],
+  "summary": "Enregistrer et interroger des valeurs logiques sans convention O/N.",
+  "lang": "sql",
+  "before": "CREATE TABLE TEST_FLAG (ACTIF CHAR(1));\nSELECT * FROM TEST_FLAG WHERE ACTIF = 'O';",
+  "after": "CREATE TABLE TEST_FLAG (ACTIF BOOLEAN);\nSELECT * FROM TEST_FLAG WHERE ACTIF IS TRUE;",
+  "requirements": [
+    "IBM i 7.5 : groupe Db2 SF99950 niveau 1 pour la livraison initiale.",
+    "IBM i 7.6 : fonction incluse dans la version ; vérifier les correctifs en vigueur."
+  ],
+  "source": "https://www.ibm.com/support/pages/ibm-i-75-base-enhancements",
+  "revision": 1,
+  "publishedAt": "2022-05",
+  "updatedAt": "2026-12-27"
+}

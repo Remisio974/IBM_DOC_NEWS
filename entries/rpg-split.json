@@ -1,0 +1,27 @@
+{
+  "id": "rpg-split",
+  "category": "rpg",
+  "period": "Printemps 2021",
+  "date": "2021-04",
+  "title": "%SPLIT, %LOWER et %UPPER",
+  "versions": [
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6"
+  ],
+  "summary": "Découper un texte et convertir sa casse avec des fonctions intégrées.",
+  "lang": "rpg",
+  "before": "maj = %xlate('abcdefghijklmnopqrstuvwxyz' :\n             'ABCDEFGHIJKLMNOPQRSTUVWXYZ' : texte);",
+  "after": "maj = %upper(texte);\nmin = %lower(texte);\nmots = %split(texte : ',');",
+  "requirements": [
+    "7.3 : compilateur SI76100 ; runtime SI76098",
+    "7.4 : compilateur SI76101 ; runtime SI76099",
+    "Compilation 7.4 vers 7.3 : SI76109",
+    "Les PTF runtime s’appliquent à chaque partition d’exécution 7.3/7.4."
+  ],
+  "source": "https://www.ibm.com/support/pages/rpg-cafe-new-built-ins-lower-upper-and-split",
+  "revision": 1,
+  "publishedAt": "2021-04",
+  "updatedAt": "2026-12-27"
+}

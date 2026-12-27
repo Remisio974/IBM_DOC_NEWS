@@ -1,0 +1,27 @@
+{
+  "id": "rpg-strictkeys",
+  "category": "rpg",
+  "period": "Printemps 2021",
+  "date": "2021-04",
+  "title": "EXPROPTS(*STRICTKEYS)",
+  "versions": [
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6"
+  ],
+  "summary": "Détecter à la compilation certaines incompatibilités de longueur des clés de recherche.",
+  "lang": "rpg",
+  "before": "chain (codeArticle : agence) ARTICLES;",
+  "after": "ctl-opt expropts(*strictkeys);\n// ... déclarations ...\nchain (codeArticle : agence) ARTICLES;",
+  "requirements": [
+    "Compilateur 7.3 : SI76100",
+    "Compilateur 7.4 : SI76101",
+    "Compilation 7.4 vers 7.3 : SI76109",
+    "7.5 et 7.6 : fonctionnalité héritée."
+  ],
+  "source": "https://www.ibm.com/support/pages/rpg-cafe-option-stricter-rules-keys",
+  "revision": 1,
+  "publishedAt": "2021-04",
+  "updatedAt": "2026-12-27"
+}

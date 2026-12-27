@@ -1,0 +1,27 @@
+{
+  "id": "rpg-minmaxarr",
+  "category": "rpg",
+  "period": "Automne 2021",
+  "date": "2021-09",
+  "title": "%MAXARR et %MINARR : indice des extrêmes",
+  "versions": [
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6"
+  ],
+  "summary": "Trouver directement l’indice de la première valeur minimale ou maximale.",
+  "lang": "rpg",
+  "before": "idx = 1;\nfor i = 2 to %elem(qte);\n  if qte(i) > qte(idx);\n    idx = i;\n  endif;\nendfor;",
+  "after": "idx = %maxarr(qte);\nmaxQte = qte(idx);",
+  "requirements": [
+    "Compilateur 7.3 : SI77165",
+    "Compilateur 7.4 : SI77166",
+    "Compilation 7.4 vers 7.3 : SI77167",
+    "7.5 et 7.6 : fonctionnalité héritée ; vérifier les correctifs en vigueur."
+  ],
+  "source": "https://www.ibm.com/support/pages/rpg-cafe-fall-2021-new-built-functions-maxarr-and-minarr",
+  "revision": 1,
+  "publishedAt": "2021-09",
+  "updatedAt": "2026-12-27"
+}

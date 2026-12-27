@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "id": "rpg-inz-list",
+      "revision": 1,
+      "sha256": "6a25fc48d15adaa8031c7cd3edcc2abfe340ce418b1f27c013cfae7eb47d69bd",
+      "path": "entries/rpg-inz-list.json"
+    },
+    {
+      "id": "db-boolean",
+      "revision": 1,
+      "sha256": "162882f1a605f11d1f7b9b1a7d113268278c876b204f5042496c77772a0787b9",
+      "path": "entries/db-boolean.json"
+    },
+    {
+      "id": "rpg-minmaxarr",
+      "revision": 1,
+      "sha256": "353041c8fa86270b62cc8fcd520d1b2c85505330899e8f0d6325608de5cb571e",
+      "path": "entries/rpg-minmaxarr.json"
+    },
+    {
+      "id": "rpg-split",
+      "revision": 1,
+      "sha256": "35b5e4ecc89387b028eb6cb2f04a6242f110a66f97045e8a276d5ca175e4aec1",
+      "path": "entries/rpg-split.json"
+    },
+    {
+      "id": "rpg-strictkeys",
+      "revision": 1,
+      "sha256": "8951a6cce3c40f14940656cd520e6c8e2a380a85b77118f2a02640908af2e656",
+      "path": "entries/rpg-strictkeys.json"
+    },
+    {
+      "id": "db-drop-if-exists",
+      "revision": 1,
+      "sha256": "84f11184df0e3db080322024c98d15fb8c293018df3f087896fab783b8108009",
+      "path": "entries/db-drop-if-exists.json"
+    }
+  ]
+}
