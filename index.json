@@ -33,9 +33,15 @@
     },
     {
       "id": "db-drop-if-exists",
-      "revision": 1,
-      "sha256": "84f11184df0e3db080322024c98d15fb8c293018df3f087896fab783b8108009",
+      "revision": 2,
+      "sha256": "5889380f243928e68cccf7752b249fb0d5071acef2c55c5cfba5dc60e9ce638f",
       "path": "entries/db-drop-if-exists.json"
+    },
+    {
+      "id": "services-ifs-read",
+      "revision": 1,
+      "sha256": "db7fbb47255787ab1195531dc2fdeb761403be550aeeca43987c3aa5b8d7f10e",
+      "path": "entries/services-ifs-read.json"
     }
   ]
 }

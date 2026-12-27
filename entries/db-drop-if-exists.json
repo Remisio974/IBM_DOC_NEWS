@@ -1,10 +1,11 @@
 {
   "id": "db-drop-if-exists",
   "category": "db",
-  "period": "IBM i 7.4 TR3 · 2020",
+  "period": "IBM i 7.3 TR9 / 7.4 TR3 · 2020",
   "date": "2020-11",
   "title": "DROP IF EXISTS",
   "versions": [
+    "7.3",
     "7.4",
     "7.5",
     "7.6"
@@ -14,12 +15,13 @@
   "before": "DROP TABLE QTEMP.TEST;\n-- Gérer explicitement SQL0204 si absente.",
   "after": "DROP TABLE IF EXISTS QTEMP.TEST;",
   "requirements": [
+    "7.3 : groupe Db2 SF99703 niveau 22 (livraison TR9).",
     "7.4 : groupe Db2 SF99704 niveau 10 (livraison TR3).",
     "7.5 et 7.6 : fonctionnalité héritée.",
     "Exemple destructif : utiliser uniquement une table de test."
   ],
-  "source": "https://www.ibm.com/support/pages/ibm-i-74-tr3-enhancements",
-  "revision": 1,
+  "source": "https://www.ibm.com/support/pages/node/6250925",
+  "revision": 2,
   "publishedAt": "2020-11",
   "updatedAt": "2026-12-27"
 }
