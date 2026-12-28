@@ -1,1 +1,182 @@
-[]
+[
+  {
+    "detectedAt": "2026-12-28T06:08:52+00:00",
+    "draft": {
+      "after": "",
+      "before": "",
+      "category": "",
+      "requirements": [],
+      "summary": "",
+      "title": "",
+      "versions": []
+    },
+    "id": "e9016fbe396e90fe86030cd1",
+    "kind": "initial",
+    "source": "https://www.ibm.com/support/pages/rpg-cafe",
+    "sourceTitle": "Première lecture de la source",
+    "status": "à vérifier",
+    "url": "https://www.ibm.com/support/pages/rpg-cafe"
+  },
+  {
+    "detectedAt": "2026-12-28T06:08:52+00:00",
+    "draft": {
+      "after": "",
+      "before": "",
+      "category": "",
+      "requirements": [],
+      "summary": "",
+      "title": "",
+      "versions": []
+    },
+    "id": "869cc49a52bf047a5f4dc9fe",
+    "kind": "initial",
+    "source": "https://www.ibm.com/support/pages/db2-i-technology-updates",
+    "sourceTitle": "Première lecture de la source",
+    "status": "à vérifier",
+    "url": "https://www.ibm.com/support/pages/db2-i-technology-updates"
+  },
+  {
+    "detectedAt": "2026-12-28T06:08:52+00:00",
+    "draft": {
+      "after": "",
+      "before": "",
+      "category": "",
+      "requirements": [],
+      "summary": "",
+      "title": "",
+      "versions": []
+    },
+    "id": "200ba27f2ceb63f4e178db33",
+    "kind": "initial",
+    "source": "https://www.ibm.com/support/pages/db2-i-functional-enhancements",
+    "sourceTitle": "Première lecture de la source",
+    "status": "à vérifier",
+    "url": "https://www.ibm.com/support/pages/db2-i-functional-enhancements"
+  },
+  {
+    "detectedAt": "2026-12-28T06:08:52+00:00",
+    "draft": {
+      "after": "",
+      "before": "",
+      "category": "",
+      "requirements": [],
+      "summary": "",
+      "title": "",
+      "versions": []
+    },
+    "id": "dd45e8ff027df7704690c5f0",
+    "kind": "initial",
+    "source": "https://volubis.fr/pausecafe.html",
+    "sourceTitle": "Première lecture de la source",
+    "status": "à vérifier",
+    "url": "https://volubis.fr/pausecafe.html"
+  },
+  {
+    "detectedAt": "2026-12-28T06:08:52+00:00",
+    "draft": {
+      "after": "",
+      "before": "",
+      "category": "",
+      "requirements": [],
+      "summary": "",
+      "title": "",
+      "versions": []
+    },
+    "id": "72a3ae2f4a2f1da95b4086ff",
+    "kind": "initial",
+    "source": "https://www.volubis.fr/Pausecaf/PAUSECAF96.html",
+    "sourceTitle": "Première lecture de la source",
+    "status": "à vérifier",
+    "url": "https://www.volubis.fr/Pausecaf/PAUSECAF96.html"
+  },
+  {
+    "detectedAt": "2026-12-28T06:08:52+00:00",
+    "draft": {
+      "after": "",
+      "before": "",
+      "category": "",
+      "requirements": [],
+      "summary": "",
+      "title": "",
+      "versions": []
+    },
+    "id": "90507015da7e3b6c9f24a0b3",
+    "kind": "initial",
+    "source": "https://www.volubis.fr/Pausecaf/PAUSECAF94.html",
+    "sourceTitle": "Première lecture de la source",
+    "status": "à vérifier",
+    "url": "https://www.volubis.fr/Pausecaf/PAUSECAF94.html"
+  },
+  {
+    "detectedAt": "2026-12-28T06:08:52+00:00",
+    "draft": {
+      "after": "",
+      "before": "",
+      "category": "",
+      "requirements": [],
+      "summary": "",
+      "title": "",
+      "versions": []
+    },
+    "id": "20ecf67fce766798466949e3",
+    "kind": "initial",
+    "source": "https://www.volubis.fr/Pausecaf/PAUSECAF93.html",
+    "sourceTitle": "Première lecture de la source",
+    "status": "à vérifier",
+    "url": "https://www.volubis.fr/Pausecaf/PAUSECAF93.html"
+  },
+  {
+    "detectedAt": "2026-12-28T06:08:52+00:00",
+    "draft": {
+      "after": "",
+      "before": "",
+      "category": "",
+      "requirements": [],
+      "summary": "",
+      "title": "",
+      "versions": []
+    },
+    "id": "fc04a3e2a22289b70dda812b",
+    "kind": "initial",
+    "source": "https://www.volubis.fr/Pausecaf/PAUSECAF92.html",
+    "sourceTitle": "Première lecture de la source",
+    "status": "à vérifier",
+    "url": "https://www.volubis.fr/Pausecaf/PAUSECAF92.html"
+  },
+  {
+    "detectedAt": "2026-12-28T06:08:52+00:00",
+    "draft": {
+      "after": "",
+      "before": "",
+      "category": "",
+      "requirements": [],
+      "summary": "",
+      "title": "",
+      "versions": []
+    },
+    "id": "32f682c1c70f8cf3d2a5a824",
+    "kind": "initial",
+    "source": "https://www.volubis.fr/Pausecaf/PAUSECAF91.html",
+    "sourceTitle": "Première lecture de la source",
+    "status": "à vérifier",
+    "url": "https://www.volubis.fr/Pausecaf/PAUSECAF91.html"
+  },
+  {
+    "detectedAt": "2026-12-28T06:08:52+00:00",
+    "draft": {
+      "after": "",
+      "before": "",
+      "category": "",
+      "requirements": [],
+      "summary": "",
+      "title": "",
+      "versions": []
+    },
+    "id": "c3ece10afa46080dfdb527df",
+    "kind": "initial",
+    "source": "https://www.volubis.fr/Pausecaf/PAUSECAF90.html",
+    "sourceTitle": "Première lecture de la source",
+    "status": "à vérifier",
+    "url": "https://www.volubis.fr/Pausecaf/PAUSECAF90.html"
+  }
+]
